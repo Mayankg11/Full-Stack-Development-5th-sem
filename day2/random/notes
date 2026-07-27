@@ -1,0 +1,25 @@
+// 1.why is js single threaded?
+
+// we achieve it through async and await
+
+// 2. JS is dynamically typed (means runtime the type is seen)
+
+// 3. JS uses interpreter and Java uses both interpreter and compiler.
+
+// 4.browser understands only ht,l css and js(ECMAScript) , It doesn't understand react we useses transpilers
+
+// 5. Global Execution Constant is made whenever we create a file js.
+
+// 6.JavaScript me mainly 3 types of scope hote hain:
+//    1. Global Scope 🌍
+//    2. Function Scope 🔧
+//    3. Block Scope 📦 -let aur const block scoped hote hain.
+
+//    Summary
+// Variable	  Scope Type
+// var         	Function Scope
+// let	            Block Scope
+// const	        Block Scope
+// git add .
+// git commit -m "Added new JS file"
+// git push

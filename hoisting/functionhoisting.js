@@ -11,3 +11,13 @@ console.log(add(2,4));
     console.log("hello world");
 
 })()
+//Anonymous Function
+
+// Definition:
+// An anonymous function is a function without a name.
+
+const greet = function() {
+    console.log("Hello");
+};
+
+greet();
