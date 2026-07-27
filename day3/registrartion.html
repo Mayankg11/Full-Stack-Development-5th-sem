@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Registration Form</h1>
+
+    <form id="regForm">
+
+        <label>Name:</label><br>
+        <input type="text" id="name" placeholder="Enter your Name"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" id="email" placeholder="Enter Email"><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" id="password" placeholder="Enter Password"><br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" id="dob"><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <label>City:</label><br>
+        <select id="city">
+            <option>Select City</option>
+            <option>Delhi</option>
+            <option>Noida</option>
+            <option>Ghaziabad</option>
+            <option>Lucknow</option>
+            <option>Kanpur</option>
+        </select>
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <br><br>
+
+    <div id="details">
+        <h2>Registered Details</h2>
+
+        <p id="dName">Name :</p>
+        <p id="dEmail">Email :</p>
+        <p id="dPassword">Password :</p>
+        <p id="dDob">Date of Birth :</p>
+        <p id="dGender">Gender :</p>
+        <p id="dCity">City :</p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
